@@ -1,0 +1,3 @@
+# Optional: sound effects. The game runs silently if these are not installed.
+playsound==1.2.2
+pyobjc; sys_platform == "darwin"
